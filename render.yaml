@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: studypulse
+    runtime: node
+    plan: free
+    buildCommand: node --version
+    startCommand: npm start
